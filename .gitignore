@@ -1,0 +1,7 @@
+fines.json
+evidence_photos/
+nohup.out
+bot.log
+__pycache__/
+*.pyc
+.env
